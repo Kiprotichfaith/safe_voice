@@ -1,0 +1,100 @@
+:root {
+  --primary: #4527a0;
+  --primary-light: #7e57c2;
+  --secondary: #ff5252;
+  --accent: #ffd600;
+  --dark: #1a237e;
+  --light: #f5f5f6;
+  --gray: #e1e2e1;
+  --text: #212121;
+  --text-light: #757575;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.2);
+
+  --radius-lg: 16px;
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Branding Hover Effects */
+.logo:hover {
+  transform: translateY(-2px);
+  transition: var(--transition);
+}
+
+.logo img {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+/* Dropdown & Mega Menu Transitions */
+.dropdown,
+.mega-menu {
+  background: white;
+  color: var(--text);
+  border-top: 3px solid var(--accent);
+  transform: translateY(10px);
+  transition: opacity 0.3s, transform 0.3s, visibility 0.3s;
+}
+
+.has-dropdown:hover .dropdown,
+.has-dropdown:hover .mega-menu {
+  transform: translateY(0);
+}
+
+/* Hero Section Gradient Overlay */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+              url('../images/hero-bg.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+}
+
+/* Emergency Icons Custom Circle */
+.emergency-icon {
+  width: 60px;
+  height: 60px;
+  background: rgba(94, 53, 177, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  color: var(--primary);
+}
+
+/* Social Media Buttons Glow */
+.social-links a {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: var(--transition);
+}
+
+.social-links a:hover {
+  background: var(--accent);
+  color: var(--dark);
+  transform: translateY(-3px);
+}
+
+/* Emergency Number Hover */
+.emergency-number a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 82, 82, 0.1);
+  border-radius: var(--radius-lg);
+  color: var(--secondary);
+  transition: var(--transition);
+}
+
+.emergency-number a:hover {
+  background: rgba(255, 82, 82, 0.2);
+}
+html {
+  scroll-behavior: smooth;
+}
